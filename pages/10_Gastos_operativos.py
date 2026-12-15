@@ -187,15 +187,11 @@ else:
 sin_gastos = st.checkbox(
     "El hogar o negocio no tiene gastos operativos que reportar.",
     key="sin_gastos",
-    value=sin_gastos_val or all_ceros
+    value=sin_gastos_val
 )
 
 # Condición para habilitar el botón
-puede_continuar = (valid_mask.sum() > 0) or sin_gastos or all_ceros
-
-
-
-
+puede_continuar = (valid_mask.sum() > 0) or sin_gastos
 
 # Navegación / Guardar
 c1, c2 = st.columns([0.5, 0.5])
