@@ -6,8 +6,11 @@ from zoneinfo import ZoneInfo
 import requests
 import streamlit as st
 from streamlit_js_eval import get_geolocation
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 1: Datos del asesor", page_icon="🧭")
+
+mostrar_semaforo()
 
 TZ = ZoneInfo("America/Costa_Rica")
 USE_INTERNET_TIME = True
