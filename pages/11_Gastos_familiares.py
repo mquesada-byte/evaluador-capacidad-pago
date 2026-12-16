@@ -2,8 +2,11 @@
 import streamlit as st
 import pandas as pd
 from utils.db import save_gastos_familiares, load_visita   # ✅ usamos load_visita
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 11: Gastos familiares", page_icon="🏠")
+
+mostrar_semaforo()
 
 # =========================
 # PASO 11 – Gastos familiares (multipágina)
