@@ -2,10 +2,12 @@
 import streamlit as st
 import datetime as dt
 from zoneinfo import ZoneInfo
-
 from utils.db import load_visita, save_ventas_bottomup  # 👈 importamos funciones de BD
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 4: Ventas Botton-up", page_icon="📊")
+
+mostrar_semaforo()
 
 TZ = ZoneInfo("America/Costa_Rica")
 
