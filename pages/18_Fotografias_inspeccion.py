@@ -4,6 +4,7 @@ from PIL import Image
 import io
 import os
 import pandas as pd
+from utils.connection_monitor import mostrar_semaforo
 
 # =========================
 # CONFIG
@@ -12,6 +13,8 @@ st.set_page_config(
     page_title="Paso 18: Fotografías de inspección",
     page_icon="📸",
 )
+
+mostrar_semaforo()
 
 st.title("📸 Paso 18: Fotografías de inspección")
 
