@@ -1,11 +1,14 @@
 import streamlit as st
 from utils.db import load_hechos_relevantes, save_hechos_relevantes
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(
     page_title="Paso 19: Hechos relevantes",
     page_icon="📝",
     #layout="wide"
 )
+
+mostrar_semaforo()
 
 # ======================
 # Cliente activo
