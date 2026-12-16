@@ -1,8 +1,11 @@
 import pandas as pd
 import streamlit as st
 from utils.db import get_connection, load_visita
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 13: Balance General", page_icon="📒")
+
+mostrar_semaforo()
 
 # --- Título principal ---
 st.title("📒 Paso 13: Balance General")
