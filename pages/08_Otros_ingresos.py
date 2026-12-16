@@ -4,8 +4,11 @@ import pandas as pd
 import datetime as dt
 from zoneinfo import ZoneInfo
 from utils.db import save_otros_ingresos, load_visita   # ✅ corregido
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 8: Otros ingresos del hogar", page_icon="💸")
+
+mostrar_semaforo()
 
 # =========================
 # Asegurar mes_iso
