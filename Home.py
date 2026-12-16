@@ -1,8 +1,12 @@
 # Home.py
 import os
 import streamlit as st
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Evaluador de Capacidad de Pago", page_icon="💻")
+
+mostrar_semaforo()
+
 
 def step_status(flag: str) -> str:
     return "✅" if st.session_state.get(flag) else "⏳"
