@@ -119,9 +119,36 @@ def mostrar_semaforo():
                 );
             });
 
+
             verificarConexion();
+
+            // Posición flotante del semáforo
+            const marco = window.frameElement;
+
+            if (marco) {
+                Object.assign(marco.style, {
+                    position: "fixed",
+                    top: "65px",
+                    right: "25px",
+                    width: "320px",
+                    height: "150px",
+                    zIndex: "99999",
+                    border: "none",
+                    background: "transparent"
+                });
+            }
         </script>
+
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+                background: transparent;
+            }
+        </style>
         """,
-        height=125,
+        height=0,
         scrolling=False
     )
+
+
