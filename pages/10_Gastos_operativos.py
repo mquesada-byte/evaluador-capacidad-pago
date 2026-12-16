@@ -2,8 +2,11 @@
 import streamlit as st
 import pandas as pd
 from utils.db import save_gastos_operativos, load_visita   # 👈 nuevo import
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 10: Gastos operativos", page_icon="🧾")
+
+mostrar_semaforo()
 
 # =========================
 # PASO 10 – Gastos operativos (multipágina)
