@@ -1,8 +1,8 @@
 import logging
 import math
-
 import pymssql
 import streamlit as st
+from utils.connection_monitor import mostrar_semaforo
 
 # ============================================================
 # PDF FEX — ENCABEZADO Y DATOS DEL CLIENTE
@@ -749,6 +749,8 @@ st.set_page_config(
     page_title="Paso 20: Hoja FEX",
     page_icon="📄",
 )
+
+mostrar_semaforo()
 
 st.title("📄 Paso 20 – Hoja FEX")
 
