@@ -1,8 +1,11 @@
 import streamlit as st
 import pandas as pd
 from utils.db import load_visita
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 7: Conciliación de ventas", page_icon="🧮")
+
+mostrar_semaforo()
 
 # =========================
 # Helpers
