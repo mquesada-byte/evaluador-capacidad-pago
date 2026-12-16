@@ -8,10 +8,9 @@
 import io
 import datetime as dt
 from zoneinfo import ZoneInfo
-
 import streamlit as st
 import pandas as pd
-
+from utils.connection_monitor import mostrar_semaforo
 
 # ---------- Sincronizar Balance General ----------
 def _sync_balance_general():
@@ -45,6 +44,7 @@ _sync_balance_general()
 st.set_page_config(page_title="Paso 14: Informe final", page_icon="📑", layout="centered")
 TZ = ZoneInfo("America/Costa_Rica")
 
+mostrar_semaforo()
 
 # ---------- Helpers ----------
 def _fmt_dt(x):
