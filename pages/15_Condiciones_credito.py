@@ -6,7 +6,7 @@ from utils.db import load_condiciones_credito, save_condiciones_credito
 
 
 # ======================
-# 📌 Parámetros globales
+# 📌 Parámetros globalesfrom utils.connection_monitor import mostrar_semaforo
 # ======================
 TASA_MAX_CREDITO = 36.48   # % anual, tasa máxima para todo tipo de créditos
 TASA_MAX_MICROCREDITO = 51.51  # % anual, tasa máxima para microcrédito
@@ -16,6 +16,8 @@ MONTO_MAX_MICROCREDITO = SALARIO_BASE * 1.5  # Monto máximo permitido para micr
 
 
 st.set_page_config(page_title="Paso 15: Condiciones de Crédito", page_icon="💳")
+
+mostrar_semaforo()
 
 st.title("💳 Paso 15: Condiciones de Crédito")
 st.caption("Cálculo de la cuota con y sin póliza del INS.")
