@@ -3,8 +3,11 @@ import streamlit as st
 from utils.db import load_visita, save_valoracion_asesor
 import datetime as dt
 from zoneinfo import ZoneInfo
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 6: Valoración del asesor", page_icon="📝")
+
+mostrar_semaforo()
 
 TZ = ZoneInfo("America/Costa_Rica")
 
