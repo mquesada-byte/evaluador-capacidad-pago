@@ -1,9 +1,11 @@
 import streamlit as st
 import pandas as pd
 from utils.db import save_deudas_activas, load_visita
-
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 9: Deudas activas del hogar", page_icon="💳")
+
+mostrar_semaforo()
 
 # =========================
 # PASO 9 – Deudas activas del hogar (multipágina)
