@@ -2,13 +2,15 @@
 import streamlit as st
 import datetime as dt
 from zoneinfo import ZoneInfo
-
 from utils.db import load_visita, save_ventas_p5
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(
     page_title="Paso 5: Ventas (insumos/margen, comisión o costo % ventas)",
     page_icon="🧮"
 )
+
+mostrar_semaforo()
 
 TZ = ZoneInfo("America/Costa_Rica")
 
