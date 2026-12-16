@@ -5,11 +5,14 @@
 import streamlit as st
 import pyodbc
 import fitz
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(
     page_title="Paso 17: Estados de cuenta bancarios",
     page_icon="🏦"
 )
+
+mostrar_semaforo()
 
 st.title("🏦 Paso 17 — Estados de cuenta bancarios")
 
