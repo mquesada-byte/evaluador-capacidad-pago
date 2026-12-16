@@ -2,8 +2,11 @@ import datetime as dt
 from zoneinfo import ZoneInfo
 import streamlit as st
 from utils.db import save_ventas_topdown, load_visita   # 👈 añadimos load_visita
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 3A: Ventas Top-down", page_icon="📈")
+
+mostrar_semaforo()
 
 TZ = ZoneInfo("America/Costa_Rica")
 
