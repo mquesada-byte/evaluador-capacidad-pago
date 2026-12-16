@@ -42,9 +42,10 @@ _sync_balance_general()
 
 # ---------- Config ----------
 st.set_page_config(page_title="Paso 14: Informe final", page_icon="📑", layout="centered")
-TZ = ZoneInfo("America/Costa_Rica")
 
 mostrar_semaforo()
+
+TZ = ZoneInfo("America/Costa_Rica")
 
 # ---------- Helpers ----------
 def _fmt_dt(x):
