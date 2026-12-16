@@ -5,8 +5,11 @@
 
 import streamlit as st
 import pandas as pd
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(page_title="Paso 12: Estado de Resultados", page_icon="📑")
+
+mostrar_semaforo()
 
 # ========= Helpers de lectura/formatos =========
 def _getr(path, default=None):
