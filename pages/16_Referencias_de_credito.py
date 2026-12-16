@@ -6,11 +6,14 @@ import streamlit as st
 import pyodbc
 import fitz
 from openai import OpenAI
+from utils.connection_monitor import mostrar_semaforo
 
 st.set_page_config(
     page_title="Paso 16: Referencias de crédito",
     page_icon="📄"
 )
+
+mostrar_semaforo()
 
 st.title("📄 Paso 16 — Referencias de crédito")
 
