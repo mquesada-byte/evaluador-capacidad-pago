@@ -2,11 +2,13 @@ import streamlit as st
 from utils.db import get_connection, load_visita   # 👈 usamos helpers de conexión
 import datetime as dt
 from zoneinfo import ZoneInfo
+from utils.connection_monitor import mostrar_semaforo
 
 # =========================
 # PASO 2 – Datos del cliente y del negocio
 # =========================
 st.set_page_config(page_title="Paso 2: Cliente y negocio", page_icon="👤")
+mostrar_semaforo()
 
 def init_paso2_state():
     st.session_state.setdefault("cliente", {})
