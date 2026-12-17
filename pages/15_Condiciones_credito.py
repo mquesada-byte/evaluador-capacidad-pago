@@ -3,17 +3,16 @@ import streamlit as st
 import numpy as np
 import numpy_financial as npf
 from utils.db import load_condiciones_credito, save_condiciones_credito
-
+from utils.connection_monitor import mostrar_semaforo
 
 # ======================
-# 📌 Parámetros globalesfrom utils.connection_monitor import mostrar_semaforo
+# 📌 Parámetros globales
 # ======================
 TASA_MAX_CREDITO = 36.48   # % anual, tasa máxima para todo tipo de créditos
 TASA_MAX_MICROCREDITO = 51.51  # % anual, tasa máxima para microcrédito
 SALARIO_BASE = 462_200     # Salario base en colones
 MONTO_MAX_MICROCREDITO = SALARIO_BASE * 1.5  # Monto máximo permitido para microcrédito
 # ======================
-
 
 st.set_page_config(page_title="Paso 15: Condiciones de Crédito", page_icon="💳")
 
